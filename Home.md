@@ -1,3 +1,5 @@
+# [TO DO] Instructions to clone, install deps, build and run the code Win10 using Eclipse.
+
 # C Repo Wiki
 
 List of programs to develop as part of prep course.
